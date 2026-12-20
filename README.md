@@ -1,8 +1,8 @@
-# OpenAstro for ZWO ASIAIR Plus (CM4)
+# AraOS for ZWO ASIAIR Plus (CM4)
 
 <img src="docs/araos-logo.png" alt="AraOS logo" width="240">
 
-OpenAstro OS for the **ZWO ASIAIR Plus** (first-generation, Raspberry Pi
+AraOS for the **ZWO ASIAIR Plus** (first-generation, Raspberry Pi
 CM4 based): a
 [Raspberry Pi OS Lite](https://www.raspberrypi.com/software/operating-systems/)
 (arm64, no GUI, Debian 13 "Trixie") based image with the ASIAIR Plus's
@@ -23,7 +23,7 @@ is baked into the image:
   (`renesas_usb_fw.mem`) is preinstalled and built into the initramfs, so
   the USB 3.0 ports behind the ASIAIR's Renesas xhci-pci controller work
   out of the box.
-- **Buzzer** - the OpenAstro jingle plays on the piezo (GPIO 19, same as
+- **Buzzer** - the AraOS jingle plays on the piezo (GPIO 19, same as
   the ASIAIR Pro) once the board is up, so you know it's ready without a
   screen (`/usr/local/sbin/openastro-beep`).
 
@@ -43,7 +43,7 @@ The ASIAIR Plus's OS lives on the CM4's 32 GB eMMC, reached over USB with
 [rpiboot](https://github.com/raspberrypi/usbboot). The
 [`flash/`](flash/) scripts (Linux, macOS, Windows) handle the whole
 workflow: install rpiboot, **back up the stock ZWO ASIAIR OS**, flash the
-OpenAstro image, and restore the stock backup later if you want.
+AraOS image, and restore the stock backup later if you want.
 
 > ⚠️ **Back up first.** The stock ZWO ASIAIR OS is not available for
 > download anywhere - the backup the script makes is your *only* way back
@@ -137,11 +137,11 @@ Wait for **"Verification PASSED"**.
 
 See [`flash/README.md`](flash/README.md) for more detail.
 
-### 5. Boot OpenAstro
+### 5. Boot AraOS
 
 Disconnect USB, **remove the paperclip/jumper**, and power-cycle. The 12V
 outputs and USB ports come up with the board, and the buzzer plays the
-OpenAstro jingle when it's ready.
+AraOS jingle when it's ready.
 
 To go back to stock later, enter boot mode the same way and choose
 **3) Restore**.
@@ -191,7 +191,7 @@ stays current with `sudo apt update && sudo apt upgrade`.
 ## Build the image yourself
 
 The release image is built from a stock Raspberry Pi OS Lite (arm64) image
-plus the OpenAstro layer. On an **aarch64** host (an arm64 Debian box, or a
+plus the AraOS layer. On an **aarch64** host (an arm64 Debian box, or a
 Pi itself - it's a native chroot, no emulation):
 
 ```bash
@@ -206,18 +206,18 @@ sudo build/build-openastro-image.sh 2026-06-18-raspios-trixie-arm64-lite.img.xz 
 - [`build/build-openastro-image.sh`](build/build-openastro-image.sh) - customizes
   the Raspberry Pi OS image in a chroot and produces a compressed, flashable
   `.img.xz`.
-- [`openastro/openastro-setup.sh`](openastro/openastro-setup.sh) - the OpenAstro
+- [`openastro/openastro-setup.sh`](openastro/openastro-setup.sh) - the AraOS
   layer (ASIAIR Plus power/USB enablement, WiFi AP, baked-in credentials, ZWO
   udev rule). Idempotent; also runnable directly on a booted ASIAIR Plus.
 
 ## Sibling projects
 
 - [araos-touptek-stellavita-cm4](https://github.com/open-astro/araos-touptek-stellavita-cm4)
-  - same OpenAstro layer for the ToupTek StellaVita (Pi CM4).
+  - same AraOS layer for the ToupTek StellaVita (Pi CM4).
 - [araos-raspberrypi](https://github.com/open-astro/araos-raspberrypi)
-  - same OpenAstro layer for the Raspberry Pi 3B+/4/5.
+  - same AraOS layer for the Raspberry Pi 3B+/4/5.
 - [araos-orangepi-4pro-a733](https://github.com/open-astro/araos-orangepi-4pro-a733)
-  - same OpenAstro layer for the Orange Pi 4 Pro (Allwinner A733).
+  - same AraOS layer for the Orange Pi 4 Pro (Allwinner A733).
 
 ## License
 
