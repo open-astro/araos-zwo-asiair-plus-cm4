@@ -26,7 +26,7 @@ set -euo pipefail
 REPODIR="$(cd "$(dirname "$0")/.." && pwd)"
 IMAGESDIR="$REPODIR/images"
 OS="$(uname -s)"
-RELEASE_API="https://api.github.com/repos/open-astro/openastro-zwo-asiar-plus-cm4/releases/latest"
+RELEASE_API="https://api.github.com/repos/open-astro/araos-zwo-asiair-plus-cm4/releases/latest"
 IMAGE_NAME="openastro-zwo-asiair-plus-cm4.img.xz"
 
 log()  { echo "[flash] $*"; }

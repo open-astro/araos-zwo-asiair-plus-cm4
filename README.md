@@ -1,6 +1,6 @@
 # OpenAstro for ZWO ASIAIR Plus (CM4)
 
-<img src="https://www.openastro.net/wp-content/uploads/2026/04/OpenAstro_logo.png" alt="OpenAstro logo" width="420">
+<img src="docs/araos-logo.png" alt="AraOS logo" width="240">
 
 OpenAstro OS for the **ZWO ASIAIR Plus** (first-generation, Raspberry Pi
 CM4 based): a
@@ -55,8 +55,8 @@ Clone this repository (or use **Code → Download ZIP** on GitHub and
 extract it):
 
 ```bash
-git clone https://github.com/open-astro/openastro-zwo-asiar-plus-cm4.git
-cd openastro-zwo-asiar-plus-cm4
+git clone https://github.com/open-astro/araos-zwo-asiair-plus-cm4.git
+cd araos-zwo-asiair-plus-cm4
 ```
 
 ### 2. Put the ASIAIR Plus in USB boot mode
@@ -212,11 +212,11 @@ sudo build/build-openastro-image.sh 2026-06-18-raspios-trixie-arm64-lite.img.xz 
 
 ## Sibling projects
 
-- [openastro-touptek-stellavita](https://github.com/open-astro/openastro-touptek-stellavita)
+- [araos-touptek-stellavita-cm4](https://github.com/open-astro/araos-touptek-stellavita-cm4)
   - same OpenAstro layer for the ToupTek StellaVita (Pi CM4).
-- [openastro-raspberrypi](https://github.com/open-astro/openastro-raspberrypi)
+- [araos-raspberrypi](https://github.com/open-astro/araos-raspberrypi)
   - same OpenAstro layer for the Raspberry Pi 3B+/4/5.
-- [openastro-orangepi4pro](https://github.com/open-astro/openastro-orangepi4pro)
+- [araos-orangepi-4pro-a733](https://github.com/open-astro/araos-orangepi-4pro-a733)
   - same OpenAstro layer for the Orange Pi 4 Pro (Allwinner A733).
 
 ## License

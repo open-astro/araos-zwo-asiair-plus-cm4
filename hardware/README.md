@@ -3,7 +3,7 @@
 Placeholder for a hardware/software inventory captured live from a running
 stock ASIAIR Plus (CM4), with its original configs and scripts - the
 counterpart of `hardware/stellavita-cm4-32g/` in
-[openastro-touptek-stellavita](https://github.com/open-astro/openastro-touptek-stellavita).
+[araos-touptek-stellavita-cm4](https://github.com/open-astro/araos-touptek-stellavita-cm4).
 
 Known so far (per the
 [install guide](https://www.openastro.net/docs/sbc-install/zwo-asiair-plus-cm4)):

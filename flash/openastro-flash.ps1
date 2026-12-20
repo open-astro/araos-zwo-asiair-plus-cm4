@@ -34,7 +34,7 @@ param(
 $ErrorActionPreference = 'Stop'
 $RepoDir   = Split-Path $PSScriptRoot -Parent
 $ImagesDir = Join-Path $RepoDir 'images'
-$ReleaseApi = 'https://api.github.com/repos/open-astro/openastro-zwo-asiar-plus-cm4/releases/latest'
+$ReleaseApi = 'https://api.github.com/repos/open-astro/araos-zwo-asiair-plus-cm4/releases/latest'
 $ImageName  = 'openastro-zwo-asiair-plus-cm4.img.xz'
 
 function Log($msg) { Write-Host "[flash] $msg" }

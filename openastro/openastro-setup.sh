@@ -94,8 +94,8 @@ update-initramfs -u >/dev/null 2>&1 || update-initramfs -c -k all >/dev/null
 # ============================================================
 # The ASIAIR Plus has a piezo buzzer reachable from GPIO 19, same as the
 # ASIAIR Pro (not an ALSA device; verified audibly on live ASIAIR Plus CM4
-# hardware). Same jingle and mechanism as openastro-zwo-asiar-pro and
-# openastro-touptek-stellavita (which uses GPIO 12).
+# hardware). Same jingle and mechanism as araos-zwo-asiair-pro-pi4 and
+# araos-touptek-stellavita-cm4 (which uses GPIO 12).
 log "Installing buzzer jingle..."
 cat > /usr/local/sbin/openastro-beep <<'EOF'
 #!/usr/bin/python3
